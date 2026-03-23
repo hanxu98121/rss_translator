@@ -3,6 +3,8 @@ __pycache__/
 .omc/
 .git/
 archive/
+config.json
+AGENTS.md
 nul
 *_cn.xml
 *_cn.txt
