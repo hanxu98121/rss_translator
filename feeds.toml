@@ -1,0 +1,108 @@
+# Daily RSS feeds to translate
+# mode options: "both" (default), "title" (title only), "summary" (title + 50-char Chinese summary)
+# postprocess options: ["copy_desc_to_itunes", "copy_desc_to_content_encoded", ...]
+
+[feeds.bbc_top_stories]
+url = "http://feeds.bbci.co.uk/news/rss.xml"
+name = "BBC Top Stories"
+enabled = true
+
+[feeds.bbc_world]
+url = "http://feeds.bbci.co.uk/news/world/rss.xml"
+name = "BBC World"
+enabled = true
+
+[feeds.bbc_asia]
+url = "http://feeds.bbci.co.uk/news/world/asia/rss.xml"
+name = "BBC Asia"
+enabled = true
+# Example: custom prompt to keep English tech terms
+# prompt = "翻译时保留英文技术术语，如 AI、GDP、NATO 等。不要翻译地名和人名。"
+
+[feeds.bbc_tech]
+url = "http://feeds.bbci.co.uk/news/technology/rss.xml"
+name = "BBC Technology"
+enabled = true
+prompt = "翻译时保留英文技术术语（如 AI、GPU、API、HTTP 等）和公司名称（如 Google、Apple、Microsoft）。科技新闻风格翻译。"
+# mode = "title"  # Only translate titles for tech news
+
+[feeds.smh_latest]
+url = "https://www.smh.com.au/rss/feed.xml"
+name = "SMH Latest News"
+enabled = true
+
+[feeds.smh_federal]
+url = "https://www.smh.com.au/rss/politics/federal.xml"
+name = "SMH Federal Politics"
+enabled = true
+
+[feeds.smh_nsw]
+url = "https://www.smh.com.au/rss/national/nsw.xml"
+name = "SMH NSW News"
+enabled = true
+
+[feeds.smh_world]
+url = "https://www.smh.com.au/rss/world.xml"
+name = "SMH World"
+enabled = true
+
+[feeds.reuters_world_rss]
+url = "https://feeds.megaphone.fm/reutersworldnews"
+name = "Reuters World News"
+enabled = true
+prompt = "专业新闻翻译，保留英文人名、地名和机构名称"
+postprocess = ["copy_desc_to_itunes", "copy_desc_to_content_encoded"]
+
+[feeds.wsj_world]
+url = "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+name = "WSJ World News"
+enabled = true
+prompt = "专业新闻翻译，保留英文人名、地名和机构名称"
+
+[feeds.wsj_opinion]
+url = "https://feeds.content.dowjones.io/public/rss/RSSOpinion"
+name = "WSJ Opinion"
+enabled = true
+prompt = "专业新闻翻译，保留英文人名、地名和机构名称"
+
+[feeds.wsj_politics]
+url = "https://feeds.content.dowjones.io/public/rss/socialpoliticsfeed"
+name = "WSJ Politics"
+enabled = true
+prompt = "专业新闻翻译，保留英文人名、地名和机构名称"
+
+[feeds.wsj_economy]
+url = "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
+name = "WSJ Economy"
+enabled = true
+prompt = "专业新闻翻译，保留英文人名、地名和机构名称"
+
+# ============================================================
+# Scraper feeds (websites without standard RSS)
+# ============================================================
+
+[feeds.reuters_news]
+name = "Reuters Top News"
+enabled = true
+source = "sitemap"
+sitemap_url = "https://www.reuters.com/arc/outboundfeeds/news-sitemap/?outputType=xml"
+site_profile = "reuters"
+prompt = "专业新闻翻译，保留英文人名、地名和机构名称"
+mode = "summary"  # Summarize long descriptions to 50 chars
+
+[feeds.cnn_world]
+name = "CNN World"
+enabled = true
+source = "html"
+url = "https://edition.cnn.com/"
+engine = "bs4"
+site_profile = "cnn"
+prompt = "专业新闻翻译，保留英文人名、地名和机构名称"
+mode = "summary"  # Summarize long descriptions to 50 chars
+
+# Example: translate to Japanese instead of Chinese
+# [feeds.bbc_world_ja]
+# url = "http://feeds.bbci.co.uk/news/world/rss.xml"
+# name = "BBC World (Japanese)"
+# enabled = true
+# target_lang = "Japanese"

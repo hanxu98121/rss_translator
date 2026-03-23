@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Translated RSS Feeds</title>
+    <dateCreated>Fri, 20 Mar 2026 00:00:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="BBC" title="BBC">
+      <outline type="rss" text="BBC Top Stories (翻译)" title="BBC Top Stories (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/bbc_top_stories.xml"/>
+      <outline type="rss" text="BBC World (翻译)" title="BBC World (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/bbc_world.xml"/>
+      <outline type="rss" text="BBC Asia (翻译)" title="BBC Asia (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/bbc_asia.xml"/>
+      <outline type="rss" text="BBC Technology (翻译)" title="BBC Technology (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/bbc_tech.xml"/>
+    </outline>
+    <outline text="SMH" title="SMH">
+      <outline type="rss" text="SMH Latest News (翻译)" title="SMH Latest News (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/smh_latest.xml"/>
+      <outline type="rss" text="SMH Federal Politics (翻译)" title="SMH Federal Politics (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/smh_federal.xml"/>
+      <outline type="rss" text="SMH NSW News (翻译)" title="SMH NSW News (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/smh_nsw.xml"/>
+      <outline type="rss" text="SMH World (翻译)" title="SMH World (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/smh_world.xml"/>
+    </outline>
+    <outline text="WSJ" title="WSJ">
+      <outline type="rss" text="WSJ Opinion (翻译)" title="WSJ Opinion (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/wsj_opinion.xml"/>
+      <outline type="rss" text="WSJ World News (翻译)" title="WSJ World News (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/wsj_world.xml"/>
+      <outline type="rss" text="WSJ Politics (翻译)" title="WSJ Politics (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/wsj_politics.xml"/>
+      <outline type="rss" text="WSJ Economy (翻译)" title="WSJ Economy (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/wsj_economy.xml"/>
+    </outline>
+    <outline text="Other" title="Other">
+      <outline type="rss" text="Reuters Top News (翻译)" title="Reuters Top News (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/reuters_news.xml"/>
+      <outline type="rss" text="CNN World (翻译)" title="CNN World (翻译)" xmlUrl="https://pub-16df60b2291d44f9adbc3ee97078cc64.r2.dev/cnn_world.xml"/>
+    </outline>
+  </body>
+</opml>
